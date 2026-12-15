@@ -1,7 +1,7 @@
 import pandas as pd
 
 # 1. Load the data
-df = pd.read_csv(r"C:\Work Folder\week 4\dataset\raw\Titanic-Dataset.csv")
+df = pd.read_csv(r"C:\Work Folder\Titanic_Survival_Analysis_Project\dataset\raw\Titanic-Dataset.csv")
 
 #no of missing values
 print("Missing values before cleaning:")

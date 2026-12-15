@@ -3,7 +3,7 @@ import matplotlib.pyplot as plt
 import seaborn as sns
 
 # 1. Load the cleaned data
-df = pd.read_csv(r"C:\Work Folder\week 4\dataset\processed\titanic_clean.csv")
+df = pd.read_csv(r"C:\Work Folder\Titanic_Survival_Analysis_Project\dataset\processed\titanic_clean.csv")
 
 # 2. Overall survival rate
 print("Overall survival rate:", round(df["Survived"].mean() * 100, 1), "%")

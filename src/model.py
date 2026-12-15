@@ -5,7 +5,7 @@ from sklearn.ensemble import RandomForestClassifier
 from sklearn.metrics import accuracy_score
 
 # 1. Load the cleaned data
-df = pd.read_csv(r"C:\Work Folder\week 4\dataset\processed\titanic_clean.csv")
+df = pd.read_csv(r"C:\Work Folder\Titanic_Survival_Analysis_Project\dataset\processed\titanic_clean.csv")
 
 # 2. Turn text into numbers (the model only understands numbers)
 df["Sex"] = df["Sex"].map({"male": 0, "female": 1})
